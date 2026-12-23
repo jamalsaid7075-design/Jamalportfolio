@@ -789,3 +789,385 @@ body.dark-mode .email {
     background: #334155;
     color: #60a5fa;
 }
+/* MOBILE RESPONSIVE DESIGN */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navbar */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        position: relative;
+        width: 100%;
+        padding: 15px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .menu-btn {
+        display: block;
+        cursor: pointer;
+        font-size: 28px;
+        background: transparent;
+        border: none;
+        color: inherit;
+        z-index: 1001;
+    }
+
+    .theme-btn {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #1c1c1c;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        gap: 20px;
+        z-index: 1000;
+        list-style: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px;
+        text-decoration: none;
+    }
+
+    /* Hero section */
+    .hero {
+        width: 100%;
+        padding: 60px 15px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(25px, 6vw, 36px);
+    }
+
+    .intro {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .profile-photo {
+        width: 220px;
+        max-width: 80%;
+        height: auto;
+    }
+
+    /* Sections */
+    .section {
+        width: 100%;
+        padding: 50px 18px;
+    }
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .skill-card,
+    .project-card,
+    .education-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Very small screens */
+@media screen and (max-width: 400px) {
+    .logo {
+        font-size: 24px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .welcome {
+        font-size: 13px;
+    }
+}
+/* FINAL RESPONSIVE FIX */
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Mobile Navbar */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        width: 100%;
+        padding: 12px 15px;
+        gap: 10px;
+        position: relative;
+    }
+
+    .logo {
+        font-size: 23px;
+        margin-right: auto;
+    }
+
+    .menu-btn {
+        display: block;
+        font-size: 27px;
+        padding: 5px 8px;
+        color: #172033;
+        z-index: 1002;
+    }
+
+    .theme-btn {
+        width: 38px;
+        height: 38px;
+        flex-shrink: 0;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 15px 0;
+        gap: 0;
+        flex-direction: column;
+        align-items: center;
+        background: #ffffff;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        z-index: 1001;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    /* Dark mode mobile menu */
+    body.dark-mode .nav-links {
+        background: #172033;
+    }
+
+    body.dark-mode .menu-btn {
+        color: #ffffff;
+    }
+
+    /* Hero */
+    .hero {
+        width: 100%;
+        min-height: auto;
+        padding: 55px 15px;
+    }
+
+    .hero h1 {
+        font-size: clamp(25px, 7vw, 38px);
+        overflow-wrap: anywhere;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .welcome {
+        letter-spacing: 2px;
+        font-size: 11px;
+    }
+
+    .intro {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 5px;
+        font-size: 14px;
+    }
+
+    .profile-photo {
+        width: 160px;
+        height: 160px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .btn {
+        padding: 11px 18px;
+        font-size: 13px;
+    }
+
+    .cv-btn {
+        margin-top: 15px;
+    }
+
+    /* Sections */
+    .section {
+        width: 100%;
+        max-width: 100%;
+        padding: 55px 18px;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+    /* Skills */
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .skill-card {
+        width: 100%;
+        padding: 25px 18px;
+    }
+
+    /* Projects */
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 22px 18px;
+    }
+
+    .project-card h3 {
+        font-size: 19px;
+    }
+
+    /* Education */
+    .education-card {
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding: 22px 15px;
+    }
+
+    /* Contact */
+    .contact-section {
+        width: 100%;
+        padding: 55px 15px;
+    }
+
+    .contact-container {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .contact-info,
+    .contact-message {
+        padding: 22px 15px;
+    }
+
+    .contact-item {
+        gap: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    /* Footer */
+    footer {
+        padding: 20px 10px;
+        font-size: 12px;
+    }
+}
+
+/* Small mobile screens */
+@media screen and (max-width: 400px) {
+
+    .navbar {
+        padding: 10px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .profile-photo {
+        width: 140px;
+        height: 140px;
+    }
+
+    .project-card {
+        padding: 18px 13px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+}
